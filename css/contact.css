@@ -1,0 +1,214 @@
+*{
+  box-sizing: border-box;
+}
+
+body{
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  color: #111;
+}
+
+header{
+  background-color: #007bff;
+  color: #fff;
+  padding: 20px 0;
+}
+
+.nav-container{
+  width: 92%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  gap: 12px;
+}
+
+/* naslov */
+@keyframes changeColor{
+  from { color: #fff; }
+  to { color: #007bff; }
+}
+
+.h1{
+  white-space: nowrap;
+  animation: changeColor 2s infinite alternate;
+}
+
+.menu-toggle{
+  display: none;
+}
+
+.hamburger{
+  display: inline-flex;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+  padding: 8px;
+}
+
+.hamburger span{
+  width: 28px;
+  height: 3px;
+  background: #fff;
+  border-radius: 2px;
+}
+
+.nav{
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 10px;
+  width: 220px;
+  background-color: #007bff;
+  padding: 12px 14px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.20);
+  z-index: 999;
+}
+
+.menu-toggle:checked + .hamburger + .nav{
+  display: block;
+}
+
+.nav ul{
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav ul li{
+  display: block;
+  margin: 12px 0;
+}
+
+.nav ul li a{
+  color: #fff;
+  text-decoration: none;
+}
+
+.nav ul li a:hover{
+  color: rgb(202, 202, 202);
+}
+
+main{
+  padding: 16px;
+}
+
+.contact-section{
+  max-width: 800px;
+  margin: 24px auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.10);
+}
+
+.contact-section h2{
+  margin: 0 0 16px 0;
+  font-size: 1.6em;
+}
+
+.contact-details p{
+  margin: 0 0 10px 0;
+  font-size: 1em;
+  line-height: 1.6;
+  color: #444;
+}
+
+.telefon,
+.email{
+  text-decoration: none;
+  color: #007bff;
+}
+
+.telefon:hover,
+.email:hover{
+  text-decoration: underline;
+}
+
+.map-container{
+  margin-top: 16px;
+}
+
+.map-container iframe{
+  width: 100%;
+  height: 300px;
+  border: 0;
+  border-radius: 10px;
+}
+
+.footer{
+  text-align: center;
+  background: #fff;
+  padding: 14px 10px;
+  margin-top: 20px;
+  color: #111;
+}
+
+
+@media (min-width: 768px){
+
+  main{
+    padding: 24px;
+  }
+
+  .contact-section{
+    padding: 28px;
+  }
+
+  .contact-section h2{
+    font-size: 1.9em;
+  }
+
+  .contact-details p{
+    font-size: 1.1em;
+  }
+
+  .map-container iframe{
+    height: 380px;
+  }
+}
+
+
+@media (min-width: 1024px){
+
+  .nav-container{
+    width: 90%;
+  }
+
+
+  .hamburger{
+    display: none;
+  }
+
+  .nav{
+    display: block;
+    position: static;
+    width: auto;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+    border-radius: 0;
+  }
+
+  .nav ul li{
+    display: inline;
+    margin: 0 0 0 20px;
+  }
+
+  .nav ul li a{
+    display: inline;
+  }
+
+  .contact-section{
+    margin: 50px auto;
+  }
+
+  .map-container iframe{
+    height: 450px;
+  }
+}

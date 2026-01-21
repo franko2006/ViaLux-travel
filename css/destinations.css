@@ -1,0 +1,276 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #f9f9f9;
+}
+
+header {
+    background-color: #007bff;
+    color: white;
+    padding: 20px 0;
+}
+
+.nav-container {
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a:hover{
+    color: rgb(202, 202, 202);
+}
+
+.destinations-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.destination-card {
+    display: flex; 
+    justify-content:center; 
+    margin-bottom: 30px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+.destination-info {
+    color: black;
+    flex: 1; 
+    padding-right: 20px; 
+}
+
+.destination-image {
+    flex: 1; 
+    text-align: right; 
+}
+
+.destination-image {
+    max-width: 100%; 
+    border-radius: 10px;
+}
+
+.destination-card h3 {
+
+    font-size: 1.5em;
+    margin-top: 15px;
+}
+
+.destination-card p {
+    margin-top: 10px;
+    color: #444;
+}
+
+.footer{
+    text-align: center;
+}
+
+.destination-card{
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.destination-card:hover{
+  cursor: pointer;
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+@keyframes changeColor{
+    from {color: rgb(255, 255, 255);}
+    to {color: #007bff}
+}
+.h1{
+    animation: changeColor 2s infinite alternate;
+}
+
+.provjeridostupnost {
+    background-color: #ff5833;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.provjeridostupnost:hover {
+    background-color: #c63200;
+}
+
+
+.h1{
+  white-space: nowrap;
+}
+.menu-toggle{
+  display: none;
+}
+
+.hamburger{
+  display: inline-flex;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+  padding: 8px;
+}
+.hamburger span{
+  width: 28px;
+  height: 3px;
+  background: #fff;
+  border-radius: 2px;
+}
+
+/* dropdown nav */
+.nav{
+  display: none;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 10px;
+  width: 220px;
+  background-color: #007bff;
+  padding: 12px 14px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.20);
+  z-index: 999;
+}
+.menu-toggle:checked + .hamburger + .nav{ display: block; }
+
+.nav ul{
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.nav ul li{
+  display: block;  
+  margin: 12px 0;
+}
+
+.nav-container{
+  width: 92%;
+  gap: 12px;
+}
+
+main{
+  padding: 16px;
+}
+
+
+.destination-card{
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px;
+}
+
+.destination-info{ padding-right: 0; }
+
+.destination-image{
+  text-align: left;
+}
+
+.destination-card img{
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+}
+
+@media (min-width: 768px){
+
+  main{
+    padding: 24px;
+    max-width: 90%;
+    margin: 0 auto;
+  }
+
+  .destination-card{
+    flex-direction: row;
+    align-items: stretch;
+    gap: 18px;
+    padding: 18px;
+  }
+
+  .destination-info{
+    flex: 1.4;
+    padding-right: 0;
+  }
+
+  .destination-image{
+    flex: 1;
+    text-align: right;
+    display: flex;
+    align-items: center;      
+    justify-content: flex-end;
+  }
+
+  .destination-card img{
+    width: 100%;
+    max-width: 380px;         
+    height: 240px;            
+    object-fit: cover;
+  }
+}
+
+
+@media (min-width: 1024px){
+
+  .hamburger{
+    display: none;
+  }
+
+  .nav{
+    display: block;
+    position: static;
+    width: auto;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+    border-radius: 0;
+  }
+
+  .nav ul li{
+    display: inline;
+    margin: 0 0 0 20px;
+  }
+
+  .nav-container{
+    width: 90%;
+  }
+
+  main{
+    max-width: 90%;
+    padding: 40px 20px;
+  }
+
+  .destination-card{
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .destination-card img{
+    max-width: 460px;
+    height: 300px;
+  }
+}
